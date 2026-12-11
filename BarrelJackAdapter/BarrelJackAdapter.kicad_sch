@@ -1143,7 +1143,7 @@
 					(hide yes)
 				)
 			)
-			(property "DigiKey PN" "TPS563207DRLRCT-ND"
+			(property "DigiKeyPN" "TPS563207DRLRCT-ND"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2553,33 +2553,6 @@
 				(justify left)
 			)
 		)
-		(property "DigiKeyPN" "35-PRPC004SAAN-RC-ND"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Sullins Connector Solutions"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "PRPC004SAAN-RC"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Value" "Conn_01x04"
 			(at 123.19 41.9099 0)
 			(effects
@@ -2610,6 +2583,33 @@
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 120.65 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DigiKeyPN" "35-PRPC004SAAN-RC-ND"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Sullins Connector Solutions"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "PRPC004SAAN-RC"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2872,7 +2872,7 @@
 				)
 			)
 		)
-		(property "Value" "49.9k"
+		(property "Value" "220k"
 			(at 188.976 118.364 90)
 			(effects
 				(font
@@ -2898,7 +2898,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Resistor, small US symbol"
+		(property "Description" ""
 			(at 185.42 119.38 0)
 			(effects
 				(font
@@ -2907,7 +2907,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C4117233"
+		(property "LCSC" "C123420"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2916,7 +2916,7 @@
 				(hide yes)
 			)
 		)
-		(property "DigiKeyPN" "541-CRCW060349K9FKECCT-ND"
+		(property "DigiKeyPN" "311-220KHRCT-ND"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2925,7 +2925,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Vishay Intertech"
+		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2934,7 +2934,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CRCW060349K9FKEC"
+		(property "MPN" "RC0603FR-07220KL"
 			(at 0 0 0)
 			(effects
 				(font
@@ -3070,33 +3070,6 @@
 				(justify left)
 			)
 		)
-		(property "DigiKeyPN" "35-PRPC004SAAN-RC-ND"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Sullins Connector Solutions"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "PRPC004SAAN-RC"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Value" "Conn_01x04"
 			(at 111.125 41.9099 0)
 			(effects
@@ -3127,6 +3100,33 @@
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 108.585 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DigiKeyPN" "35-PRPC004SAAN-RC-ND"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Sullins Connector Solutions"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "PRPC004SAAN-RC"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3801,33 +3801,6 @@
 				(justify right)
 			)
 		)
-		(property "DigiKeyPN" "CP-102AH-ND"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Same Sky (Formerly CUI Devices)"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "PJ-102AH"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Value" "Barrel_Jack_Switch"
 			(at 57.15 110.4901 0)
 			(effects
@@ -3857,6 +3830,33 @@
 		)
 		(property "Description" "DC Barrel Jack with an internal switch"
 			(at 63.5 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DigiKeyPN" "CP-102AH-ND"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Same Sky (Formerly CUI Devices)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "PJ-102AH"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3909,15 +3909,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C2971424"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Value" "LDL112PV33R"
 			(at 240.03 109.22 0)
 			(effects
@@ -3948,6 +3939,15 @@
 		)
 		(property "Description" ""
 			(at 223.52 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C2971424"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4083,139 +4083,6 @@
 			(project "BarrelJackAdapter"
 				(path "/aaab64ee-7a3b-4934-854f-34abe2430c7e"
 					(reference "#PWR017")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 180.34 124.46 180)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7a30d970-a53c-4da2-8096-f0b328584ac2")
-		(property "Reference" "R2"
-			(at 182.245 123.1899 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "10k"
-			(at 182.245 125.7299 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 180.34 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 180.34 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor, small US symbol"
-			(at 180.34 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C844918"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DigiKeyPN" "541-10.0KHCT-ND"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "Vishay Intertech"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "CRCW060310K0FKEA"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Tolerance:Preferred" "1%"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Power:Min" "100mW"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Intent:Type" "resistor"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "af786ce3-43dc-4ff2-a467-c91fd5156ce7")
-		)
-		(pin "2"
-			(uuid "995e3bb0-4c75-4a7f-af91-1b517eb198ed")
-		)
-		(instances
-			(project "BarrelJackAdapter"
-				(path "/aaab64ee-7a3b-4934-854f-34abe2430c7e"
-					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -4567,7 +4434,7 @@
 				)
 			)
 		)
-		(property "Value" "10uH"
+		(property "Value" "4.7uH"
 			(at 185.42 111.76 90)
 			(effects
 				(font
@@ -4593,7 +4460,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "10uH, 1A, 4x4 body"
+		(property "Description" ""
 			(at 185.42 114.3 0)
 			(effects
 				(font
@@ -4602,7 +4469,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2050513"
+		(property "LCSC" "C3224051"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4611,7 +4478,7 @@
 				(hide yes)
 			)
 		)
-		(property "DigiKeyPN" "535-12314-1-ND"
+		(property "DigiKeyPN" "535-12322-1-ND"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4629,7 +4496,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "ASPI-4030S-100M-T"
+		(property "MPN" "ASPI-4030S-4R7M-T"
 			(at 0 0 0)
 			(effects
 				(font
@@ -5167,6 +5034,139 @@
 			(project ""
 				(path "/aaab64ee-7a3b-4934-854f-34abe2430c7e"
 					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 180.34 124.46 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c2222cc7-bada-4ff4-ac18-4d5a913241f6")
+		(property "Reference" "R2"
+			(at 182.245 123.1899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "30k"
+			(at 182.245 125.7299 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 180.34 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 180.34 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 180.34 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C100001"
+			(at 360.68 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DigiKeyPN" "311-30.0KHRCT-ND"
+			(at 360.68 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 360.68 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RC0603FR-0730KL"
+			(at 360.68 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Tolerance:Preferred" "1%"
+			(at 360.68 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Power:Min" "62.5mW"
+			(at 360.68 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Intent:Type" "resistor"
+			(at 360.68 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "42229810-e636-4f18-8ee3-6b1b51d2710c")
+		)
+		(pin "2"
+			(uuid "876b34fe-6114-4f21-8d83-ce5c9ff03cf1")
+		)
+		(instances
+			(project ""
+				(path "/aaab64ee-7a3b-4934-854f-34abe2430c7e"
+					(reference "R2")
 					(unit 1)
 				)
 			)
